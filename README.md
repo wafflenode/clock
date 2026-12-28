@@ -43,9 +43,3 @@ the WaffleNode source.
 Algorithm: Ed25519
 Public key (hex): 7cf07aaa806087b7bbb5dcadcf3bfcf6050fb3518f58e1cfdfb5fb6b59028249
 SHA-256 fingerprint: 60854d4b46f894f7d1ff1838c600366d6c5c3924d4f00bdf4f8680e7161a034b
-
-## Status
-
-Pre-launch testing: tick files currently land on the dev-test branch.
-The production clock starts at launch, when ticks move to the main
-branch and this note comes out.
