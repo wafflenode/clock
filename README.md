@@ -2,8 +2,9 @@
 
 This repository is the public mirror of the WaffleNode clock: a
 hash-chained log that ticks once a minute on wafflenode.com. Every tick
-records the state of the WaffleNode draw and lock chains at that
-minute, so anyone can keep their own copy of the history. If the
+records the state of the WaffleNode draw and lock chains in the minute
+it is made, up to the moment it ticks, so anyone can keep their own
+copy of the history. If the
 history on the site ever changed, it would no longer match the copies
 here.
 
