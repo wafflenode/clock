@@ -1,0 +1,16 @@
+{
+  "tick_seq": 2718,
+  "minute": 29977538,
+  "minute_iso": "2026-12-30T17:38:00.000Z",
+  "prev_tick_hash": "752de4c0a62f4d553f0242fd55c4e0662bd05e9490428821f59d65f125dd911b",
+  "tick_hash": "f5964ac9fbe8fd6b7360e187bc9f2214b013ce84e6774f66cfdc0864e94b4800",
+  "round": 35258302,
+  "round_sig_sha256": "0938c121879c6fc8669f299d7ee47b2d80c1605007c1b9a0b8948a3330e72ff2",
+  "lock_head": "165c7194826f267238c050034263b329337230323facdffef686b7d499d147fe",
+  "lock_count": 62,
+  "draw_head": "3092bae62f620263c7eae54ba0b5724c1665985e9d9cc74d298ddef8aed28826",
+  "draw_count": 62,
+  "epoch": 1,
+  "gap_minutes": 0,
+  "signature": "73638079ab595a5a93ed896005fe46e588c59fde026a1770ebf45e9a4589c549437e7ed09cf2ce1c52f7d29547a1be08c3c7416046974f11cab878b61150df04"
+}
